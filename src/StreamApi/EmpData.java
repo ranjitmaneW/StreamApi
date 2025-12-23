@@ -131,7 +131,9 @@ public void setSalary(double salary) {
 
 
 
-
+public String getUpperCaseName() {
+    return name.toUpperCase();
+}
 
 
 
@@ -140,7 +142,7 @@ public void setSalary(double salary) {
 		
 		
 		
-		
+	
 		List<EmpData>  obji=  new ArrayList<>();
 		
 		
@@ -164,9 +166,9 @@ public void setSalary(double salary) {
 				
 				
 				);
-		
+		//this is Example one 
 	
-		/*s
+/*	
 		List<Integer> num=Arrays.asList(10,20,30,40,50,60,80,70,10,30,1,20,60,40,30);
 		
 		
